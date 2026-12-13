@@ -1,196 +1,197 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=250&amp;section=header&amp;text=MOHAMED%20SAYED&amp;fontSize=70&amp;fontColor=ffffff&amp;animation=twinkling&amp;fontAlignY=32&amp;desc=Backend%20Engineer%20%7C%20.NET%20and%20C%23%20%7C%20API%20Architect&amp;descAlignY=52&amp;descSize=18&amp;descAlign=50" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=700&amp;size=25&amp;duration=2500&amp;pause=800&amp;color=B983FF&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=%3E+whoami;Backend+Developer+crafting+.NET+APIs;%3E+cat+skills.json;C%23+%7C+ASP.NET+Core+%7C+EF+Core+%7C+SQL+Server;%3E+cat+resilience.json;Redis+%7C+Hangfire+%7C+Health+Checks;%3E+status+--current;Compiling+ideas+into+production+code..." alt="Typing SVG"/>
-
-<br/>
-
-![profile views](https://komarev.com/ghpvc/?username=MoSayed335&color=b983ff&style=for-the-badge&label=PROFILE+VIEWS)
-[![Open to Work](https://img.shields.io/badge/OPEN_TO_WORK-00FF7F?style=for-the-badge&logo=briefcase&logoColor=black&labelColor=000000)](mailto:mo.sayed2037@gmail.com)
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,40:312E81,75:6D28D9,100:0D9488&amp;height=255&amp;section=header&amp;text=MOHAMED%20SAYED&amp;fontSize=66&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=BACKEND%20DEVELOPER%20%20%2F%20%20C%23%20%2B%20.NET&amp;descSize=21&amp;descAlignY=56&amp;animation=fadeIn" alt="Mohamed Sayed — Backend Developer · C# and .NET" />
+  <br/>
+  <img width="86%" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=600&amp;size=23&amp;duration=2900&amp;pause=1300&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=780&amp;lines=%24+dotnet+run+--project+Shatbly;%3E+Building+booking+workflows+with+ASP.NET+Core;%24+dotnet+test;%3E+Can+one+customer+cancel+another%27s+booking%3F;%24+python+calculator.py;%3E+Teaching+Python+in+Arabic+at+Baassma" alt="I build .NET backends, test access rules and teach Python in Arabic." />
+  <p><strong>Cairo, Egypt</strong> &nbsp; / &nbsp; Computer Science · Class of 2027 &nbsp; / &nbsp; Open to junior roles &amp; internships</p>
+  <a href="https://mosayed335.github.io/MYPortfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"/></a>
+  <a href="https://github.com/MoSayed335/CV/blob/main/Mohamed_Sayed_Abdelkader%28BackendDotnet%29.pdf"><img alt="View CV" src="https://img.shields.io/badge/View_CV-312E81?style=for-the-badge&amp;logo=readme&amp;logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/mo7amed-abdelkader/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-155E75?style=for-the-badge"/></a>
+  <a href="mailto:mo.sayed2037@gmail.com"><img alt="Email Mohamed" src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/></a>
+  <br/><br/>
+  <a href="#projects">Projects</a> &nbsp; · &nbsp; <a href="#booking">Inside Shatbly</a> &nbsp; · &nbsp; <a href="#stack">Tech stack</a> &nbsp; · &nbsp; <a href="#teaching">Teaching</a> &nbsp; · &nbsp; <a href="#activity">Activity</a>
 </div>
 
-<br/>
+## 01 &nbsp; / &nbsp; `whoami`
 
-## ⚡ System Boot Sequence
+I'm **Mohamed**, a final-year Computer Science student at Cairo Higher Institute. I build web applications and REST APIs with **C#, ASP.NET Core and SQL Server**. I also teach Python in Arabic.
 
-<table width="100%">
-<tr>
-<td width="55%" valign="top">
+My favorite part of backend development is finding the question hiding behind a simple button. Take **Book now**. What if two people pick the same slot? What if the payment succeeds but the notification fails? Those are the cases I like to sketch out before I write a controller.
 
 ```yaml
-> initializing_developer_profile.exe
-
-name:        Mohamed Sayed
-role:        Backend Developer
-stack:       [C#, .NET, ASP.NET Core, SQL Server, Redis]
-status:      🟢 online — open to opportunities
-currently:
-  building:  Scalable REST APIs w/ ASP.NET Core
-  learning:  Clean Architecture, CQRS, DDD
-  reliability:
-    - Redis caching layers
-    - Hangfire background jobs
-    - ASP.NET Core Health Checks
-  debugging: My own sleep schedule 😅
-ask_me:      C# · EF Core · SQL performance tuning
-contact:     mo.sayed2037@gmail.com
-
-> boot successful. profile loaded ✅
+mohamed@cairo:
+  building:  "Booking systems, recruitment APIs and online stores"
+  testing:   "Business rules and permissions in .NET"
+  studying:  "Application security, Clean Architecture and DDD"
+  teaching:  "Python for Beginners at Baassma"
+  looking_for: "Junior .NET backend roles and internships"
 ```
 
-</td>
-<td width="45%" valign="top" align="center">
+<a name="projects"></a>
 
-<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="100%" style="border-radius: 12px;"/>
+## 02 &nbsp; / &nbsp; Selected projects
 
-<br/>
-<img src="https://forthebadge.com/images/badges/built-with-love.svg"/>
-<img src="https://forthebadge.com/images/badges/uses-git.svg"/>
+### [Shatbly ↗](https://github.com/MoSayed335/Servers-Booking-Platform) &nbsp; · &nbsp; Service booking platform
 
-</td>
-</tr>
-</table>
+**A customer needs a service today. A worker has two hours free. How do they find each other and agree on a time?**
 
----
+I built two booking paths. Customers can request help immediately or choose a future slot from a worker’s schedule. Workers manage their availability and showcase previous work. Once the two sides connect, they can chat and follow booking updates in real time.
 
-## 🧬 Skill Matrix
+| Feature | How I built it |
+| :--- | :--- |
+| Finding a worker | Service categories, worker profiles, portfolios and reviews |
+| Choosing a time | Worker availability and separate flows for instant and scheduled requests |
+| Staying in sync | SignalR hubs for chat and notifications |
+| Paying for a service | Stripe integration and promotion codes |
+| Running the application | Hangfire background jobs and ASP.NET Core Health Checks |
 
-<table width="100%">
+**[Try Shatbly](https://shtbly.runasp.net/)** &nbsp; / &nbsp; [Browse the source](https://github.com/MoSayed335/Servers-Booking-Platform)
+
+<table>
 <tr>
 <td width="50%" valign="top">
 
-**⚙️ Core .NET Ecosystem**
-<br/>
-![C#](https://img.shields.io/badge/C%23-Expert-239120?style=flat-square&logo=c-sharp&logoColor=white)
-<br/>
-![.NET](https://img.shields.io/badge/.NET-Expert-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-<br/>
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-Expert-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
-<br/>
-![EF Core](https://img.shields.io/badge/EF%20Core-Advanced-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-<br/>
-![Web API](https://img.shields.io/badge/RESTful%20Web%20API-Advanced-008080?style=flat-square&logo=fastapi&logoColor=white)
+### [JobApplication.API ↗](https://github.com/MoSayed335/JobApplication.API)
+
+**Recruitment workflows**
+
+Recruiters publish jobs. Candidates browse openings and submit applications. I separated reads and writes with MediatR and used roles to control recruiter actions.
+
+`ASP.NET Core` `CQRS` `MediatR` `JWT`
 
 </td>
 <td width="50%" valign="top">
 
-**🛡️ Data, Caching & Reliability**
-<br/>
-![SQL Server](https://img.shields.io/badge/SQL%20Server-Advanced-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
-<br/>
-![Redis](https://img.shields.io/badge/Redis-Advanced-DC382D?style=flat-square&logo=redis&logoColor=white)
-<br/>
-![Hangfire](https://img.shields.io/badge/Hangfire-Advanced-1E1E2E?style=flat-square&logo=dotnet&logoColor=white)
-<br/>
-![Health Checks](https://img.shields.io/badge/ASP.NET%20Health%20Checks-Advanced-00b894?style=flat-square&logo=dotnet&logoColor=white)
-<br/>
-![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-Growing-00b894?style=flat-square)
+### [LostAndFound.API ↗](https://github.com/MoSayed335/LostAndFound.API)
+
+**Item reports and ownership claims**
+
+I built this API during an eight-day EraaSoft bootcamp. A unique index enforces the duplicate-claim rule at the database level, even when requests arrive together.
+
+`.NET 9` `Identity` `EF Core` `Hangfire`
 
 </td>
 </tr>
-</table>
-
----
-
-## 🕹️ Tech Stack
-
-<details open>
-<summary><b>💻 Backend & Language Core</b></summary>
-<br/>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio&amp;theme=dark" height="60"/>
-</p>
-</details>
-
-<details open>
-<summary><b>🧩 .NET Ecosystem & Reliability</b></summary>
-<br/>
-<p align="center">
-<img src="https://img.shields.io/badge/ASP.NET%20Core-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hangfire-1E1E2E?style=for-the-badge&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/Health%20Checks-00b894?style=for-the-badge&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/SignalR-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white"/>
-</p>
-</details>
-
-<details open>
-<summary><b>🗄️ Data & Caching</b></summary>
-<br/>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mssql,redis,postgres&amp;theme=dark" height="60"/>
-</p>
-</details>
-
-<details open>
-<summary><b>☁️ DevOps, Cloud & Tooling</b></summary>
-<br/>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,postman&amp;theme=dark" height="60"/>
-</p>
-</details>
-
-<details open>
-<summary><b>🖥️ Editors & OS</b></summary>
-<br/>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=vscode,windows&amp;theme=dark" height="60"/>
-</p>
-</details>
-
----
-
-## 🧱 Architecture Highlights
-
-<table width="100%">
 <tr>
-<td align="center" width="25%">
+<td width="50%" valign="top">
 
-**🚀 Caching**
-<br/>
-Redis-backed caching to cut DB load and speed up hot-path reads
+### [Student Management ↗](https://github.com/MoSayed335/Student_Management_System)
 
-</td>
-<td align="center" width="25%">
+**Access to academic records**
 
-**⏱️ Background Jobs**
-<br/>
-Hangfire for scheduled & fire-and-forget jobs, with a dashboard for job monitoring
+Students and instructors need different views of the same records. I worked with row-level security for data access and encryption for national ID numbers.
+
+`SQL Server` `RLS` `Authorization`
 
 </td>
-<td align="center" width="25%">
+<td width="50%" valign="top">
 
-**❤️ Health Monitoring**
-<br/>
-ASP.NET Core Health Checks wired to DB, Redis & external dependencies
+### [DockerDemo.API ↗](https://github.com/MoSayed335/DockerDemo.API)
 
-</td>
-<td align="center" width="25%">
+**From source code to a container**
 
-**🧭 Clean Architecture**
-<br/>
-Layered API design following SOLID & separation of concerns
+I used a small API to practice multi-stage Docker builds, separate the SDK from the runtime and map a local port to the container’s HTTP port.
+
+`.NET 10` `Docker` `Web API`
 
 </td>
 </tr>
 </table>
 
----
+<details>
+<summary><strong>More work &nbsp; / &nbsp; E-commerce and cinema booking</strong></summary>
 
-## 📈 Live Metrics Dashboard
+- **E-commerce API** — Product search, filtered and paginated catalogs, shopping carts, discounts, Stripe checkout and order management. I also worked on refresh token issuance and revocation.
+- **Cinema management** — An ASP.NET Core MVC application with admin tools for managing listings and a customer flow for choosing seats.
 
-<div align="center">
+[Browse all repositories →](https://github.com/MoSayed335?tab=repositories)
 
-<img src="https://github-readme-stats.vercel.app/api?username=MoSayed335&amp;show_icons=true&amp;theme=radical&amp;hide_border=true&amp;count_private=true&amp;include_all_commits=true" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoSayed335&amp;layout=compact&amp;theme=radical&amp;hide_border=true" height="170"/>
+</details>
 
-<img src="https://streak-stats.demolab.com?user=MoSayed335&amp;theme=radical&amp;hide_border=true&amp;fire=b983ff" width="70%"/>
+<a name="booking"></a>
 
-<img src="https://github-profile-trophy.vercel.app/?username=MoSayed335&amp;theme=radical&amp;no-frame=true&amp;row=1&amp;column=7" width="90%"/>
+## 03 &nbsp; / &nbsp; Inside Shatbly
 
-</div>
+### What happens after someone clicks “Book now”?
+
+Here’s how I think about a scheduled booking. This simplified design shows where I’d put the checks and which outcomes I’d test.
+
+```mermaid
+flowchart TD
+    A[Booking request] --> B{Allowed to book?}
+    B -->|No| C[Reject request]
+    B -->|Yes| D{Slot available?}
+    D -->|No| E[Offer another time]
+    D -->|Yes| F[Reserve slot in SQL Server]
+    F -->|Conflict| E
+    F -->|Saved| G[Confirm booking]
+    G --> H[Notify worker via SignalR]
+    G --> I[Schedule reminder via Hangfire]
+```
+
+**The tricky case is two customers seeing the same free slot.** Both requests can pass the availability check before either one saves. For fixed slots, I’d enforce uniqueness on the worker and slot in SQL Server. For bookings with variable durations, I’d check for overlapping time ranges inside a transaction with appropriate isolation.
+
+<details>
+<summary><strong>Open my test plan &nbsp; / &nbsp; Five cases worth checking</strong></summary>
+
+| Scenario | Expected behavior |
+| :--- | :--- |
+| Two customers request the same slot at once | Only one reservation succeeds. The other customer can choose a new time. |
+| A customer tries to cancel someone else’s booking | Access is denied and the booking stays unchanged. |
+| A customer submits the same request twice | A repeated request with the same idempotency key returns the original outcome. |
+| A worker goes offline before confirmation | The booking remains saved and the worker can see it after reconnecting. |
+| A reminder runs after cancellation | The job checks the current booking status and skips the reminder. |
+
+I’d use **unit tests** for cancellation rules and **integration tests** with SQL Server for concurrent reservations. An in-memory collection can’t tell me how the database handles two competing writes.
+
+</details>
+
+<a name="stack"></a>
+
+## 04 &nbsp; / &nbsp; Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,redis,docker,git,github,postman,visualstudio,vscode,python&amp;theme=dark&amp;perline=5" width="310" alt="C#, .NET, Redis, Docker, Git, GitHub, Postman, Visual Studio, VS Code and Python"/>
+</p>
+
+| Area | What I use |
+| :--- | :--- |
+| **Backend** | C# · ASP.NET Core Web API · MVC · Razor · LINQ |
+| **Data** | SQL Server · Entity Framework Core · Redis |
+| **Identity** | ASP.NET Core Identity · JWT · Refresh tokens · Google sign-in · Email verification |
+| **Authorization** | Roles · Claims · Policies · Row-level security |
+| **Application design** | SOLID · Dependency injection · DTOs · AutoMapper · CQRS · MediatR |
+| **Real-time and background work** | SignalR · Hangfire · Health Checks |
+| **Testing and delivery** | Unit testing · Postman · Scalar · Git · Docker |
+| **Other languages** | Python · C++ · Java |
+
+<a name="teaching"></a>
+
+## 05 &nbsp; / &nbsp; Teaching Python in Arabic
+
+At [Baassma](https://baassma.tech/), I designed **48 short lessons** for *Python for Beginners*. Each lesson takes about five to seven minutes and gives students something they can run or change while they follow along.
+
+| First project | What students practice |
+| :--- | :--- |
+| **Number guessing game** | Read a guess, compare it with a hidden number and keep the loop running until the player gets it right. |
+| **Calculator using functions** | Split operations into functions, return results and handle division by zero. |
+
+One question I like asking beginners is **“What changes if you replace `return` with `print`?”** A calculator makes the difference easy to see. Try using the first answer in a second calculation.
+
+[Course code ↗](https://github.com/MoSayed335/Python-For-Beginner) &nbsp; / &nbsp; [Visit Baassma ↗](https://baassma.tech/)
+
+## 06 &nbsp; / &nbsp; Currently learning
+
+- **Application security** — Writing tests that check whether a signed-in user can access only the resources they own.
+- **Software architecture** — Exploring how to keep booking rules independent of controllers, database access and notification providers.
+- **Networking** — Following an HTTP request from DNS lookup through TCP and TLS to the ASP.NET Core pipeline.
+
+<a name="activity"></a>
+
+## 07 &nbsp; / &nbsp; GitHub activity
+
+<p align="center">
+  <a href="https://github.com/MoSayed335?tab=repositories"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MoSayed335&amp;bg_color=0D1117&amp;color=C4B5FD&amp;line=8B5CF6&amp;point=2DD4BF&amp;area=true&amp;area_color=5B21B6&amp;hide_border=true&amp;custom_title=Recent%20contributions" alt="Mohamed Sayed’s recent GitHub contributions"/></a>
+</p>
 
 ---
 
@@ -204,53 +205,9 @@ Layered API design following SOLID & separation of concerns
 
 ---
 
-## 🎯 Currently Compiling
-
-<table width="100%">
-<tr>
-<td align="center" width="33%">
-
-### 🔭 Building
-Backend systems & REST APIs with ASP.NET Core
-
-</td>
-<td align="center" width="33%">
-
-### 🌱 Learning
-Clean Architecture, CQRS & Domain-Driven Design
-
-</td>
-<td align="center" width="33%">
-
-### 🤝 Open To
-Backend Developer roles & collaborations
-
-</td>
-</tr>
-</table>
-
 <div align="center">
-
-## 📄 Resume
-
-[![Download CV](https://img.shields.io/badge/DOWNLOAD-CV-b983ff?style=for-the-badge&logo=readdotcv&logoColor=white&labelColor=000000)](https://github.com/MoSayed335/CV/blob/main/Mohamed_Sayed_Abdelkader(BackendDotnet).pdf)
-
-</div>
-
----
-
-<div align="center">
-
-## 🌐 Transmission Channels
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mo7amed-abdelkader)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MoSayed335)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mo.sayed2037@gmail.com)
-
-<br/>
-
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&amp;weight=600&amp;size=18&amp;duration=3000&amp;pause=1000&amp;color=b983ff&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=%2B+Always+learning...;%2B+Always+shipping...;%2B+Always+debugging+with+a+smile+%F0%9F%98%84" alt="footer typing"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=150&amp;section=footer" width="100%"/>
-
+  <h2>Let’s build something together</h2>
+  <p>I'm looking for a junior .NET backend role or internship in Egypt or remotely.</p>
+  <p><a href="mailto:mo.sayed2037@gmail.com"><strong>mo.sayed2037@gmail.com</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/mo7amed-abdelkader/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://mosayed335.github.io/MYPortfolio/">Portfolio</a></p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,40:312E81,75:6D28D9,100:0D9488&amp;height=110&amp;section=footer" width="100%" alt=""/>
 </div>
