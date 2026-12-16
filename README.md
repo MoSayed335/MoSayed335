@@ -5,7 +5,10 @@
   <p><em>Build with precision. Test with intent. Secure by design.</em></p>
   <p><strong>Cairo, Egypt</strong> &nbsp; / &nbsp; Computer Science · Class of 2027 &nbsp; / &nbsp; Open to junior roles &amp; internships</p>
   <a href="https://mosayed335.github.io/MYPortfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-9F1239?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"/></a>
-  <a href="https://github.com/MoSayed335/CV/blob/main/Mohamed%20AbdelKader.pdf"><img alt="View CV" src="https://img.shields.io/badge/View_CV-2B1016?style=for-the-badge&amp;logo=readme&amp;logoColor=white"/></a>
+  <!-- <a href="https://github.com/MoSayed335/CV/blob/main/Mohamed%20AbdelKader.pdf"><img alt="View CV" src="https://img.shields.io/badge/View_CV-2B1016?style=for-the-badge&amp;logo=readme&amp;logoColor=white"/></a> -->
+  <a href="https://github.com/MoSayed335/CV/blob/main/Mohamed_Sayed_Abdelkader.pdf">
+  <img src="https://img.shields.io/badge/View_CV-991B1B?style=for-the-badge&logo=readme&logoColor=white" alt="View CV"/>
+</a>
   <a href="https://www.linkedin.com/in/mo7amed-abdelkader/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-2B1016?style=for-the-badge"/></a>
   <a href="mailto:mo.sayed2037@gmail.com"><img alt="Email Mohamed" src="https://img.shields.io/badge/Email-9F1239?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/></a>
   <br/><br/>
