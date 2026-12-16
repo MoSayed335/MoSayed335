@@ -1,26 +1,31 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,40:312E81,75:6D28D9,100:0D9488&amp;height=255&amp;section=header&amp;text=MOHAMED%20SAYED&amp;fontSize=66&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=BACKEND%20DEVELOPER%20%20%2F%20%20C%23%20%2B%20.NET&amp;descSize=21&amp;descAlignY=56&amp;animation=fadeIn" alt="Mohamed Sayed — Backend Developer · C# and .NET" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:08090B,35:21090D,70:780C1C,100:100609&amp;height=250&amp;section=header&amp;text=MOHAMED%20SAYED&amp;fontSize=60&amp;fontColor=FFF1F2&amp;fontAlignY=36&amp;desc=BACKEND%20.NET%20%20%2F%20%20QA%20%20%2F%20%20APPSEC&amp;descSize=19&amp;descAlignY=56&amp;animation=fadeIn" alt="Mohamed Sayed — Backend .NET, QA and AppSec interests" />
   <br/>
-  <img width="86%" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=600&amp;size=23&amp;duration=2900&amp;pause=1300&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=780&amp;lines=%24+dotnet+run+--project+Shatbly;%3E+Building+booking+workflows+with+ASP.NET+Core;%24+dotnet+test;%3E+Can+one+customer+cancel+another%27s+booking%3F;%24+python+calculator.py;%3E+Teaching+Python+in+Arabic+at+Baassma" alt="I build .NET backends, test access rules and teach Python in Arabic." />
+  <img width="90%" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;weight=600&amp;size=23&amp;duration=2900&amp;pause=1300&amp;color=EF4444&amp;center=true&amp;vCenter=true&amp;width=780&amp;lines=%24%20whoami;%3E%20Backend%20.NET%20Developer;%24%20dotnet%20build;%3E%20Build%20with%20precision.;%24%20dotnet%20test;%3E%20Test%20with%20intent.;%24%20security%20--learn;%3E%20Think%20beyond%20the%20happy%20path." alt="Backend .NET development, testing and application security learning." />
+  <p><em>Build with precision. Test with intent. Secure by design.</em></p>
   <p><strong>Cairo, Egypt</strong> &nbsp; / &nbsp; Computer Science · Class of 2027 &nbsp; / &nbsp; Open to junior roles &amp; internships</p>
-  <a href="https://mosayed335.github.io/MYPortfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"/></a>
-  <a href="https://github.com/MoSayed335/CV/blob/main/Mohamed_Sayed_Abdelkader%28BackendDotnet%29.pdf"><img alt="View CV" src="https://img.shields.io/badge/View_CV-312E81?style=for-the-badge&amp;logo=readme&amp;logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/mo7amed-abdelkader/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-155E75?style=for-the-badge"/></a>
-  <a href="mailto:mo.sayed2037@gmail.com"><img alt="Email Mohamed" src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/></a>
+  <a href="https://mosayed335.github.io/MYPortfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-9F1239?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"/></a>
+  <a href="https://github.com/MoSayed335/CV/blob/main/Mohamed_Sayed_Abdelkader%28BackendDotnet%29.pdf"><img alt="View CV" src="https://img.shields.io/badge/View_CV-2B1016?style=for-the-badge&amp;logo=readme&amp;logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/mo7amed-abdelkader/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-2B1016?style=for-the-badge"/></a>
+  <a href="mailto:mo.sayed2037@gmail.com"><img alt="Email Mohamed" src="https://img.shields.io/badge/Email-9F1239?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/></a>
   <br/><br/>
-  <a href="#projects">Projects</a> &nbsp; · &nbsp; <a href="#booking">Inside Shatbly</a> &nbsp; · &nbsp; <a href="#stack">Tech stack</a> &nbsp; · &nbsp; <a href="#teaching">Teaching</a> &nbsp; · &nbsp; <a href="#activity">Activity</a>
+  <a href="#profile">Profile</a> &nbsp; · &nbsp; <a href="#projects">Projects</a> &nbsp; · &nbsp; <a href="#booking">Inside Shatbly</a> &nbsp; · &nbsp; <a href="#stack">Tech stack</a> &nbsp; · &nbsp; <a href="#teaching">Teaching</a> &nbsp; · &nbsp; <a href="#learning">Learning</a> &nbsp; · &nbsp; <a href="#activity">Activity</a>
 </div>
 
-## 01 &nbsp; / &nbsp; `whoami`
+---
 
-I'm **Mohamed**, a final-year Computer Science student at Cairo Higher Institute. I build web applications and REST APIs with **C#, ASP.NET Core and SQL Server**. I also teach Python in Arabic.
+<a name="profile"></a>
+
+## `01` / WHOAMI
+
+I'm **Mohamed**, a final-year Computer Science student at Cairo Higher Institute. I build web applications and REST APIs with **C#, ASP.NET Core and SQL Server**. Alongside backend development, I practice software quality assurance, study application security, and teach Python in Arabic.
 
 My favorite part of backend development is finding the question hiding behind a simple button. Take **Book now**. What if two people pick the same slot? What if the payment succeeds but the notification fails? Those are the cases I like to sketch out before I write a controller.
 
 ```yaml
 mohamed@cairo:
   building:  "Booking systems, recruitment APIs and online stores"
-  testing:   "Business rules and permissions in .NET"
+  testing:   "QA, API behavior, business rules and permissions"
   studying:  "Application security, Clean Architecture and DDD"
   teaching:  "Python for Beginners at Baassma"
   looking_for: "Junior .NET backend roles and internships"
@@ -28,7 +33,7 @@ mohamed@cairo:
 
 <a name="projects"></a>
 
-## 02 &nbsp; / &nbsp; Selected projects
+## `02` / SELECTED PROJECTS
 
 ### [Shatbly ↗](https://github.com/MoSayed335/Servers-Booking-Platform) &nbsp; · &nbsp; Service booking platform
 
@@ -109,7 +114,7 @@ I used a small API to practice multi-stage Docker builds, separate the SDK from 
 
 <a name="booking"></a>
 
-## 03 &nbsp; / &nbsp; Inside Shatbly
+## `03` / SYSTEM ANATOMY — SHATBLY
 
 ### What happens after someone clicks “Book now”?
 
@@ -126,6 +131,13 @@ flowchart TD
     F -->|Saved| G[Confirm booking]
     G --> H[Notify worker via SignalR]
     G --> I[Schedule reminder via Hangfire]
+
+    classDef core fill:#171014,stroke:#9F1239,color:#FFF1F2,stroke-width:1.5px;
+    classDef decision fill:#450A16,stroke:#EF4444,color:#FFF1F2;
+    classDef outcome fill:#261116,stroke:#BE123C,color:#FFF1F2;
+    class A,F,G,H,I core;
+    class B,D decision;
+    class C,E outcome;
 ```
 
 **The tricky case is two customers seeing the same free slot.** Both requests can pass the availability check before either one saves. For fixed slots, I’d enforce uniqueness on the worker and slot in SQL Server. For bookings with variable durations, I’d check for overlapping time ranges inside a transaction with appropriate isolation.
@@ -147,10 +159,22 @@ I’d use **unit tests** for cancellation rules and **integration tests** with S
 
 <a name="stack"></a>
 
-## 04 &nbsp; / &nbsp; Tech stack
+## `04` / TECH STACK
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,redis,docker,git,github,postman,visualstudio,vscode,python&amp;theme=dark&amp;perline=5" width="310" alt="C#, .NET, Redis, Docker, Git, GitHub, Postman, Visual Studio, VS Code and Python"/>
+  <img alt="C#" src="https://img.shields.io/badge/C%23-9F1239?style=for-the-badge&amp;logo=csharp&amp;logoColor=white"/>
+  <img alt=".NET" src="https://img.shields.io/badge/.NET-9F1239?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white"/>
+  <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-2B1016?style=for-the-badge&amp;logo=microsoftsqlserver&amp;logoColor=white"/>
+  <img alt="Redis" src="https://img.shields.io/badge/Redis-2B1016?style=for-the-badge&amp;logo=redis&amp;logoColor=white"/>
+  <br/>
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2B1016?style=for-the-badge&amp;logo=docker&amp;logoColor=white"/>
+  <img alt="Git" src="https://img.shields.io/badge/Git-2B1016?style=for-the-badge&amp;logo=git&amp;logoColor=white"/>
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-2B1016?style=for-the-badge&amp;logo=github&amp;logoColor=white"/>
+  <img alt="Postman" src="https://img.shields.io/badge/Postman-2B1016?style=for-the-badge&amp;logo=postman&amp;logoColor=white"/>
+  <br/>
+  <img alt="Visual Studio" src="https://img.shields.io/badge/Visual%20Studio-2B1016?style=for-the-badge&amp;logo=visualstudio&amp;logoColor=white"/>
+  <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-2B1016?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white"/>
+  <img alt="Python" src="https://img.shields.io/badge/Python-9F1239?style=for-the-badge&amp;logo=python&amp;logoColor=white"/>
 </p>
 
 | Area | What I use |
@@ -166,7 +190,7 @@ I’d use **unit tests** for cancellation rules and **integration tests** with S
 
 <a name="teaching"></a>
 
-## 05 &nbsp; / &nbsp; Teaching Python in Arabic
+## `05` / KNOWLEDGE SHARING
 
 At [Baassma](https://baassma.tech/), I designed **48 short lessons** for *Python for Beginners*. Each lesson takes about five to seven minutes and gives students something they can run or change while they follow along.
 
@@ -179,35 +203,39 @@ One question I like asking beginners is **“What changes if you replace `return
 
 [Course code ↗](https://github.com/MoSayed335/Python-For-Beginner) &nbsp; / &nbsp; [Visit Baassma ↗](https://baassma.tech/)
 
-## 06 &nbsp; / &nbsp; Currently learning
+<a name="learning"></a>
 
+## `06` / CURRENT TRAINING
+
+- **Quality assurance (QA)** — Practicing API testing, edge cases, negative scenarios and business rule validation.
 - **Application security** — Writing tests that check whether a signed-in user can access only the resources they own.
 - **Software architecture** — Exploring how to keep booking rules independent of controllers, database access and notification providers.
 - **Networking** — Following an HTTP request from DNS lookup through TCP and TLS to the ASP.NET Core pipeline.
 
 <a name="activity"></a>
 
-## 07 &nbsp; / &nbsp; GitHub activity
+## `07` / CONTRIBUTION LOG
 
 <p align="center">
-  <a href="https://github.com/MoSayed335?tab=repositories"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MoSayed335&amp;bg_color=0D1117&amp;color=C4B5FD&amp;line=8B5CF6&amp;point=2DD4BF&amp;area=true&amp;area_color=5B21B6&amp;hide_border=true&amp;custom_title=Recent%20contributions" alt="Mohamed Sayed’s recent GitHub contributions"/></a>
+  <a href="https://github.com/MoSayed335?tab=repositories"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MoSayed335&amp;bg_color=0D090B&amp;color=FCA5A5&amp;line=DC2626&amp;point=FFF1F2&amp;area=true&amp;area_color=7F1D1D&amp;hide_border=true&amp;custom_title=Contribution%20Log" alt="Mohamed Sayed’s recent GitHub contributions"/></a>
 </p>
 
 ---
 
-## 🐍 Contribution Snake
+## `08` / CONTRIBUTION SNAKE
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
 
 </div>
 
 ---
 
 <div align="center">
-  <h2>Let’s build something together</h2>
+  <h2>OPEN FOR COLLABORATION</h2>
+  <p><em>Discipline in every detail. Progress in every commit.</em></p>
   <p>I'm looking for a junior .NET backend role or internship in Egypt or remotely.</p>
   <p><a href="mailto:mo.sayed2037@gmail.com"><strong>mo.sayed2037@gmail.com</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/mo7amed-abdelkader/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://mosayed335.github.io/MYPortfolio/">Portfolio</a></p>
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,40:312E81,75:6D28D9,100:0D9488&amp;height=110&amp;section=footer" width="100%" alt=""/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:08090B,35:21090D,70:780C1C,100:100609&amp;height=110&amp;section=footer" width="100%" alt=""/>
 </div>
