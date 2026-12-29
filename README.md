@@ -42,26 +42,90 @@ I'm **Mohamed**, a final-year CS student at Cairo Higher Institute. I like turni
 
 ### <img src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/stack.png" width="142" alt="TECH STACK">
 
-<img width="104" align="middle" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tag-languages.png" alt="Languages"> &nbsp; C# · Python · SQL · JavaScript · Dart · C++ · Java
+**Languages**
 
-<img width="104" align="middle" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tag-backend.png" alt="Backend"> &nbsp; .NET · ASP.NET Core Web API & MVC · SignalR · Hangfire · MediatR
+<p>
+  <img width="67" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/csharp.png" alt="C#">
+  <img width="96" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/python.png" alt="Python">
+  <img width="75" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/sql.png" alt="SQL">
+  <img width="115" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/javascript.png" alt="JavaScript">
+  <img width="79" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/dart.png" alt="Dart">
+  <img width="78" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/cplusplus.png" alt="C++">
+  <img width="79" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/java.png" alt="Java">
+</p>
 
-<img width="104" align="middle" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tag-data.png" alt="Data"> &nbsp; SQL Server · Entity Framework Core · LINQ · Redis
+**Backend & services**
 
-<img width="104" align="middle" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tag-testing.png" alt="Testing"> &nbsp; Postman · xUnit · Moq · FluentAssertions · Playwright
+<p>
+  <img width="80" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/dotnet.png" alt=".NET">
+  <img width="138" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/aspnet.png" alt="ASP.NET Core">
+  <img width="106" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/api.png" alt="Web API">
+  <img width="81" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/mvc.png" alt="MVC">
+  <img width="98" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/signalr.png" alt="SignalR">
+  <img width="106" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/hangfire.png" alt="Hangfire">
+  <img width="104" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/mediatr.png" alt="MediatR">
+  <img width="131" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/automapper.png" alt="AutoMapper">
+  <img width="88" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/stripe.png" alt="Stripe">
+</p>
 
-<details>
-<summary><strong>More tools and frameworks</strong></summary>
+**Data & machine learning**
 
-- **Development** — Git · GitHub · Docker · Visual Studio · VS Code · SQL Server Management Studio · Jupyter Notebook
-- **API documentation and logging** — OpenAPI · Scalar · Serilog · Health Checks
-- **Authentication and validation** — ASP.NET Core Identity · JWT · Google sign-in · FluentValidation
-- **Mapping and payments** — AutoMapper · Stripe
-- **Web** — HTML · CSS · Razor · Three.js · Vite · npm · Prettier
-- **Mobile** — Flutter · Provider
-- **Machine learning** — scikit-learn
+<p>
+  <img width="119" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/microsoftsqlserver.png" alt="SQL Server">
+  <img width="195" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/entityframeworkcore.png" alt="Entity Framework Core">
+  <img width="83" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/linq.png" alt="LINQ">
+  <img width="85" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/redis.png" alt="Redis">
+  <img width="251" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/ssms.png" alt="SQL Server Management Studio">
+  <img width="165" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/jupyter.png" alt="Jupyter Notebook">
+  <img width="120" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/scikitlearn.png" alt="scikit-learn">
+</p>
 
-</details>
+**Testing & observability**
+
+<p>
+  <img width="106" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/postman.png" alt="Postman">
+  <img width="85" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/xunit.png" alt="xUnit">
+  <img width="80" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/moq.png" alt="Moq">
+  <img width="155" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/fluentassertions.png" alt="FluentAssertions">
+  <img width="119" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/playwright.png" alt="Playwright">
+  <img width="95" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/serilog.png" alt="Serilog">
+  <img width="140" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/health.png" alt="Health Checks">
+</p>
+
+**Identity & API tooling**
+
+<p>
+  <img width="191" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/identity.png" alt="ASP.NET Core Identity">
+  <img width="78" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/jsonwebtokens.png" alt="JWT">
+  <img width="142" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/google.png" alt="Google sign-in">
+  <img width="155" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/fluentvalidation.png" alt="FluentValidation">
+  <img width="107" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/openapiinitiative.png" alt="OpenAPI">
+  <img width="88" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/scalar.png" alt="Scalar">
+</p>
+
+**Web & mobile**
+
+<p>
+  <img width="88" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/html5.png" alt="HTML">
+  <img width="74" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/css.png" alt="CSS">
+  <img width="87" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/razor.png" alt="Razor">
+  <img width="100" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/threedotjs.png" alt="Three.js">
+  <img width="76" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/vite.png" alt="Vite">
+  <img width="80" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/npm.png" alt="npm">
+  <img width="99" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/prettier.png" alt="Prettier">
+  <img width="93" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/flutter.png" alt="Flutter">
+  <img width="105" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/provider.png" alt="Provider">
+</p>
+
+**Development tools**
+
+<p>
+  <img width="69" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/git.png" alt="Git">
+  <img width="96" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/github.png" alt="GitHub">
+  <img width="95" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/docker.png" alt="Docker">
+  <img width="133" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/visualstudio.png" alt="Visual Studio">
+  <img width="103" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/vscode.png" alt="VS Code">
+</p>
 
 ### <img src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/book.png" width="211" alt="KNOWLEDGE SHARING">
 
