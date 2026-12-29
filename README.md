@@ -14,24 +14,54 @@
 
 ### <img src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/about.png" width="116" alt="WHOAMI">
 
-I'm **Mohamed**, a final-year CS student at Cairo Higher Institute. I build REST APIs with **C# and ASP.NET Core**. When I build a booking flow, I start with a question. **What happens if two people book the same slot at once?**
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/still-small.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/still.png">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/whoami-small.gif">
+  <img width="100%" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/whoami.gif" alt="I build REST APIs with C# and .NET, test concurrent requests and permissions, and teach Python in Arabic.">
+</picture>
+
+I'm **Mohamed**, a final-year CS student at Cairo Higher Institute. I like turning everyday questions into API tests. **If two customers book the last available slot at the same time, which request wins?**
 
 ### <img src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/projects.png" width="202" alt="SELECTED PROJECTS">
 
-- **[Shatbly](https://github.com/MoSayed335/Servers-Booking-Platform)** — Customers can book a service now or choose a future slot. SignalR keeps both sides updated in real time.
-- **[LostAndFound.API](https://github.com/MoSayed335/LostAndFound.API)** — A unique database index prevents duplicate ownership claims even when two requests arrive at once.
-- **[JobApplication.API](https://github.com/MoSayed335/JobApplication.API)** — Recruiters publish jobs and candidates apply. Roles control who can edit listings, and MediatR separates reads from writes.
+<p><a href="https://github.com/MoSayed335/Servers-Booking-Platform"><picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/shatbly-small.png">
+  <img width="100%" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/shatbly.png" alt="Shatbly — Book a service now or reserve a time slot. Follow updates and chat in real time. Built with ASP.NET Core, SignalR, Stripe. Open repository.">
+</picture></a></p>
+
+<p><a href="https://github.com/MoSayed335/LostAndFound.API"><picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/lost-small.png">
+  <img width="100%" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/lost.png" alt="LostAndFound.API — Report lost items and claim a match. A unique index blocks duplicate claims. Built with .NET 9, EF Core, xUnit. Open repository.">
+</picture></a></p>
+
+<p><a href="https://github.com/MoSayed335/JobApplication.API"><picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/jobs-small.png">
+  <img width="100%" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/jobs.png" alt="JobApplication.API — Recruiters post jobs and candidates apply. Roles control who can edit each listing. Built with CQRS, MediatR, JWT. Open repository.">
+</picture></a></p>
 
 ### <img src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/stack.png" width="142" alt="TECH STACK">
 
-<p align="center">
-  <img alt="C#" src="https://img.shields.io/badge/C%23-9F1239?style=for-the-badge&amp;logo=csharp&amp;logoColor=white"/>
-  <img alt=".NET" src="https://img.shields.io/badge/.NET-9F1239?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white"/>
-  <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-2B1016?style=for-the-badge&amp;logo=microsoftsqlserver&amp;logoColor=white"/>
-  <img alt="Redis" src="https://img.shields.io/badge/Redis-2B1016?style=for-the-badge&amp;logo=redis&amp;logoColor=white"/>
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2B1016?style=for-the-badge&amp;logo=docker&amp;logoColor=white"/>
-  <img alt="Postman" src="https://img.shields.io/badge/Postman-2B1016?style=for-the-badge&amp;logo=postman&amp;logoColor=white"/>
-</p>
+<img width="104" align="middle" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tag-languages.png" alt="Languages"> &nbsp; C# · Python · SQL · JavaScript · Dart · C++ · Java
+
+<img width="104" align="middle" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tag-backend.png" alt="Backend"> &nbsp; .NET · ASP.NET Core Web API & MVC · SignalR · Hangfire · MediatR
+
+<img width="104" align="middle" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tag-data.png" alt="Data"> &nbsp; SQL Server · Entity Framework Core · LINQ · Redis
+
+<img width="104" align="middle" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tag-testing.png" alt="Testing"> &nbsp; Postman · xUnit · Moq · FluentAssertions · Playwright
+
+<details>
+<summary><strong>More tools and frameworks</strong></summary>
+
+- **Development** — Git · GitHub · Docker · Visual Studio · VS Code · SQL Server Management Studio · Jupyter Notebook
+- **API documentation and logging** — OpenAPI · Scalar · Serilog · Health Checks
+- **Authentication and validation** — ASP.NET Core Identity · JWT · Google sign-in · FluentValidation
+- **Mapping and payments** — AutoMapper · Stripe
+- **Web** — HTML · CSS · Razor · Three.js · Vite · npm · Prettier
+- **Mobile** — Flutter · Provider
+- **Machine learning** — scikit-learn
+
+</details>
 
 ### <img src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/book.png" width="211" alt="KNOWLEDGE SHARING">
 
