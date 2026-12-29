@@ -25,7 +25,7 @@ I'm **Mohamed**, a final-year CS student at Cairo Higher Institute. I like turni
 
 ### <img src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/projects.png" width="202" alt="SELECTED PROJECTS">
 
-<p><a href="https://github.com/MoSayed335/Servers-Booking-Platform"><picture>
+<p><a href="https://github.com/Ahmedweb22/Servers-Booking-Platform"><picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/shatbly-small.png">
   <img width="100%" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/shatbly.png" alt="Shatbly — Book a service now or reserve a time slot. Follow updates and chat in real time. Built with ASP.NET Core, SignalR, Stripe. Open repository.">
 </picture></a></p>
@@ -101,20 +101,6 @@ I'm **Mohamed**, a final-year CS student at Cairo Higher Institute. I like turni
   <img width="155" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/fluentvalidation.png" alt="FluentValidation">
   <img width="107" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/openapiinitiative.png" alt="OpenAPI">
   <img width="88" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/scalar.png" alt="Scalar">
-</p>
-
-**Web & mobile**
-
-<p>
-  <img width="88" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/html5.png" alt="HTML">
-  <img width="74" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/css.png" alt="CSS">
-  <img width="87" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/razor.png" alt="Razor">
-  <img width="100" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/threedotjs.png" alt="Three.js">
-  <img width="76" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/vite.png" alt="Vite">
-  <img width="80" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/npm.png" alt="npm">
-  <img width="99" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/prettier.png" alt="Prettier">
-  <img width="93" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/flutter.png" alt="Flutter">
-  <img width="105" src="https://raw.githubusercontent.com/MoSayed335/MoSayed335/main/profile-art/tech/provider.png" alt="Provider">
 </p>
 
 **Development tools**
